@@ -1,0 +1,18 @@
+@import "tailwindcss";
+body { @apply bg-[#05080d] text-slate-200; }
+button, select { @apply cursor-pointer disabled:opacity-40; }
+option { @apply bg-slate-900; }
+.btn { @apply flex items-center gap-2 rounded-lg px-3 py-2 text-sm hover:bg-white/10; }
+.panel { @apply rounded-2xl border border-emerald-400/20 bg-white/5 backdrop-blur; }
+.orb { @apply rounded-full shrink-0; background: radial-gradient(circle at 40% 35%, #eafff2, #34f59a 25%, #067a55 55%, #03261f 75%); box-shadow: 0 0 60px #19e68a66; }
+.listening { animation: pulse-orb 1.4s ease-in-out infinite; }
+.thinking { animation: spin-orb 1.2s linear infinite; }
+.speaking { animation: pulse-orb .55s ease-in-out infinite; }
+@keyframes pulse-orb { 50% { transform: scale(1.12); } }
+@keyframes spin-orb { to { transform: rotate(360deg); filter: hue-rotate(60deg); } }
+.md { @apply space-y-3 leading-7; }
+.md pre { @apply overflow-x-auto rounded-lg bg-black p-3 text-sm text-emerald-300; }
+.md ul { @apply list-disc pl-5; } .md ol { @apply list-decimal pl-5; }
+.md table { @apply block overflow-x-auto; } .md td, .md th { @apply border border-white/20 px-2; }
+.md a { @apply text-cyan-300 underline; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }

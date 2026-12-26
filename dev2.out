@@ -1,0 +1,16 @@
+   ▲ Next.js 15.5.31
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.43.251:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 13.3s
+ ○ Compiling /api/ai/chat ...
+ ✓ Compiled /api/ai/chat in 10s (298 modules)
+ POST /api/ai/chat 200 in 18875ms
+   Reload env: .env
+ ✓ Compiled in 2.2s (195 modules)
+ ✓ Compiled /api/ai/chat in 425ms (103 modules)
+ POST /api/ai/chat 502 in 1380ms
+
+C:\Users\John\Downloads\New folder (10)>More? 

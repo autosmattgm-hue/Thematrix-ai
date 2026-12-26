@@ -1,0 +1,25 @@
+   ▲ Next.js 15.5.31
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.43.251:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 8.1s
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 11.4s (634 modules)
+ GET /service-worker.js 404 in 13218ms
+ GET /service-worker.js 404 in 226ms
+ GET /service-worker.js 404 in 563ms
+ GET /service-worker.js 404 in 207ms
+ GET /service-worker.js 404 in 205ms
+ GET /service-worker.js 404 in 258ms
+ GET /service-worker.js 404 in 520ms
+ GET /service-worker.js 404 in 225ms
+ GET /service-worker.js 404 in 288ms
+ GET /service-worker.js 404 in 582ms
+ GET /service-worker.js 404 in 241ms
+ GET /service-worker.js 404 in 231ms
+ GET /service-worker.js 404 in 233ms
+ GET /service-worker.js 404 in 237ms
+ GET /service-worker.js 404 in 213ms
+ GET /service-worker.js 404 in 273ms
