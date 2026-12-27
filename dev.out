@@ -23,3 +23,58 @@
  GET /service-worker.js 404 in 237ms
  GET /service-worker.js 404 in 213ms
  GET /service-worker.js 404 in 273ms
+ GET /service-worker.js 404 in 237ms
+ GET /service-worker.js 404 in 220ms
+ GET /service-worker.js 404 in 260ms
+ GET /service-worker.js 404 in 310ms
+ GET /service-worker.js 404 in 221ms
+ GET /service-worker.js 404 in 223ms
+ GET /service-worker.js 404 in 219ms
+ GET /service-worker.js 404 in 214ms
+ ○ Compiling / ...
+ ✓ Compiled /_not-found in 28.8s (1600 modules)
+ GET /service-worker.js 404 in 16779ms
+ GET / 200 in 13442ms
+ GET / 200 in 33993ms
+ GET / 200 in 961ms
+ GET / 200 in 378ms
+ GET /service-worker.js 404 in 204ms
+ GET /service-worker.js 404 in 180ms
+ GET /service-worker.js 404 in 177ms
+ GET /service-worker.js 404 in 216ms
+ ✓ Compiled in 2.1s (721 modules)
+ GET / 200 in 210ms
+ ✓ Compiled in 1248ms (721 modules)
+ GET / 200 in 200ms
+ ○ Compiling /talk ...
+ ✓ Compiled /talk in 3.6s (1588 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /ideas in 26.9s (1945 modules)
+ ✓ Compiled in 5.3s (865 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 17.8s (1954 modules)
+ ✓ Compiled in 8.2s (1954 modules)
+ GET /ideas 500 in 79778ms
+ GET /ideas 500 in 8704ms
+ GET /talk 500 in 102546ms
+ GET /talk 500 in 8705ms
+ GET /service-worker.js 500 in 35070ms
+ GET /service-worker.js 500 in 7222ms
+ ✓ Compiled in 4s (878 modules)
+ ✓ Compiled in 2.1s (878 modules)
+ ✓ Compiled in 1486ms (878 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 4.1s (1847 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 4.2s (1948 modules)
+ GET /service-worker.js 500 in 10419ms
+ GET /service-worker.js 500 in 216ms
+ ○ Compiling /ideas ...
+ ✓ Compiled /ideas in 1735ms (984 modules)
+ GET /ideas 200 in 3639ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 3.1s (1847 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1984ms (1948 modules)
+ GET /service-worker.js 500 in 5699ms
+ GET /service-worker.js 500 in 232ms
